@@ -1,3 +1,5 @@
+This flowchart provides a high-level overview of the main steps involved in the code, making it easier to understand the overall logic and flow of the CNN implementation.
+
 ```mermaid
 graph TD
     A[Start]
@@ -32,5 +34,3 @@ The flowchart includes the following steps:
 6. **Compute predictions**: Determine the predicted class for each input image based on the output of the softmax layer.
 7. **Evaluate accuracy**: Compute the overall accuracy of the CNN by comparing the predicted classes to the ground truth labels.
 8. **Free memory**: Free the memory allocated for the CNN layers and their outputs.
-
-This flowchart provides a high-level overview of the main steps involved in the code, making it easier to understand the overall logic and flow of the CNN implementation.
